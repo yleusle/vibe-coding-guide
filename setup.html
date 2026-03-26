@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setup - Vibe Coding Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">VIBE CODING</a>
+    <button class="hamburger" aria-label="Menu">&#9776;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a href="build.html">Build</a></li>
+      <li><a href="deploy.html">Deploy</a></li>
+      <li><a href="extra-mile.html">Extra Mile</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="content">
+  <h2>Setting Up <span>Your Tools</span></h2>
+  <p class="subtitle">From zero to ready in about 10 minutes. We'll install everything you need.</p>
+
+  <!-- Step 1: Terminal -->
+  <div class="step">
+    <div class="step-number">1</div>
+    <h3>Open Terminal</h3>
+    <p>Terminal is the app where you'll talk to Claude Code. It's already on your Mac &mdash; no installation needed.</p>
+    <ul>
+      <li>Press <strong>Cmd + Space</strong> to open Spotlight</li>
+      <li>Type <strong>"Terminal"</strong> and hit Enter</li>
+    </ul>
+    <div class="callout callout-info">
+      <strong>What is Terminal?</strong> It's a text-based way to control your computer. Instead of clicking buttons, you type commands. Don't worry &mdash; we'll tell you exactly what to type every step of the way.
+    </div>
+  </div>
+
+  <!-- Step 2: Install Homebrew -->
+  <div class="step">
+    <div class="step-number">2</div>
+    <h3>Install Homebrew</h3>
+    <p>Homebrew is a tool that makes it easy to install other tools on your Mac. Think of it as an "app store for the terminal."</p>
+    <div class="code-block">
+      <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body">/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</div>
+    </div>
+    <p>Paste this into Terminal and hit Enter. It will ask for your Mac password (you won't see characters as you type &mdash; that's normal). Follow any prompts.</p>
+    <div class="callout callout-warn">
+      <strong>Important:</strong> After installation, Homebrew may ask you to run two extra commands to add it to your PATH. Copy and run those commands exactly as shown. They usually look like: <code>echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile</code> and <code>eval "$(/opt/homebrew/bin/brew shellenv)"</code>.
+    </div>
+  </div>
+
+  <!-- Step 3: Install Node.js -->
+  <div class="step">
+    <div class="step-number">3</div>
+    <h3>Install Node.js</h3>
+    <p>Node.js is a behind-the-scenes tool that many developer tools need to work. Claude Code and Vercel both depend on it.</p>
+    <div class="code-block">
+      <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body">brew install node</div>
+    </div>
+    <p>Verify it's installed:</p>
+    <div class="code-block">
+      <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body">node --version</div>
+    </div>
+    <p>You should see a version number like <code>v25.8.2</code>.</p>
+  </div>
+
+  <!-- Step 4: Install Claude Code -->
+  <div class="step">
+    <div class="step-number">4</div>
+    <h3>Install Claude Code</h3>
+    <p>Claude Code is the AI tool that will write code for you. It runs right in your terminal.</p>
+    <div class="code-block">
+      <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body">npm install -g @anthropic-ai/claude-code</div>
+    </div>
+    <p>This installs Claude Code globally on your Mac so you can use it from anywhere.</p>
+    <div class="callout callout-info">
+      <strong>What is npm?</strong> It stands for Node Package Manager. It comes bundled with Node.js and lets you install tools made by other developers. The <code>-g</code> flag means "install globally" (available everywhere, not just one folder).
+    </div>
+  </div>
+
+  <!-- Step 5: Launch Claude Code -->
+  <div class="step">
+    <div class="step-number">5</div>
+    <h3>Launch Claude Code</h3>
+    <p>First, create a folder for your project and navigate into it. Then start Claude Code.</p>
+    <div class="code-block">
+      <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body"><span class="comment"># Create a folder for your projects</span>
+mkdir -p ~/Desktop/code
+<span class="comment"># Go into that folder</span>
+cd ~/Desktop/code
+<span class="comment"># Launch Claude Code</span>
+claude</div>
+    </div>
+    <p>The first time you run <code>claude</code>, it will ask you to log in with your Anthropic account. Follow the on-screen instructions &mdash; it usually opens a browser window.</p>
+    <div class="callout callout-tip">
+      <strong>Why create a folder first?</strong> Claude Code works inside whatever folder you're in. Any files it creates will go there. Think of it as choosing where to save your project before you start building.
+    </div>
+  </div>
+
+  <!-- Step 6: Verify -->
+  <div class="step">
+    <div class="step-number">6</div>
+    <h3>You're Ready!</h3>
+    <p>If you see a prompt that says something like <code>claude&gt;</code> or shows you a conversation interface, you're all set. Claude Code is waiting for your instructions.</p>
+    <p>Here's a quick test &mdash; type this into Claude Code:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">What can you help me build?</div>
+      </div>
+      <div>
+        <div class="chat-label">Claude</div>
+        <div class="chat-bubble chat-ai">I can help you build websites, apps, scripts, APIs, and more. Just describe what you want and I'll write the code, create the files, and help you deploy it. What do you have in mind?</div>
+      </div>
+    </div>
+    <p>If you see a response like that, you're all set. Head to the next section to build your first project.</p>
+  </div>
+
+  <div style="text-align: center; margin-top: 2rem;">
+    <a href="build.html" class="btn">Next: Build Your First Website &rarr;</a>
+  </div>
+</div>
+
+<footer>
+  <p>Vibe Coding Guide &mdash; Built with vibe coding, obviously.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

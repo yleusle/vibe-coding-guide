@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extra Mile - Vibe Coding Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">VIBE CODING</a>
+    <button class="hamburger" aria-label="Menu">&#9776;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a href="build.html">Build</a></li>
+      <li><a href="deploy.html">Deploy</a></li>
+      <li><a href="extra-mile.html">Extra Mile</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="content">
+  <h2>Go the <span>Extra Mile</span></h2>
+  <p class="subtitle">You built and deployed your first website today. Here's how to level up from here &mdash; all beginner-friendly, all vibe-codeable.</p>
+
+  <!-- Level 1: Quick Wins -->
+  <h2 style="font-size: 1.3rem; margin: 2rem 0 1rem;"><span>Level 1</span> &mdash; Quick Wins (Do These Today)</h2>
+
+  <div class="step">
+    <div class="step-number">1</div>
+    <h3>Add a Custom Domain</h3>
+    <p>Your Vercel site has a URL like <code>my-site-pearl.vercel.app</code>. You can connect a real domain name like <code>mysite.com</code> for a more professional look.</p>
+    <ul>
+      <li>Buy a domain from <a href="https://www.namecheap.com" target="_blank">Namecheap</a>, <a href="https://www.cloudflare.com/products/registrar/" target="_blank">Cloudflare</a>, or <a href="https://domains.squarespace.com" target="_blank">Squarespace Domains</a> (usually $10&ndash;15/year)</li>
+      <li>In your <a href="https://vercel.com/dashboard" target="_blank">Vercel dashboard</a>, go to your project &rarr; Settings &rarr; Domains &rarr; add your domain</li>
+      <li>Update your domain's DNS settings as Vercel instructs</li>
+    </ul>
+    <div class="callout callout-tip">
+      <strong>Vibe coding it:</strong> Tell Claude Code "help me set up a custom domain on Vercel" and it'll walk you through the DNS steps.
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-number">2</div>
+    <h3>Add Google Analytics</h3>
+    <p>Want to know how many people visit your site? Google Analytics is free and takes one prompt:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add google analytics to my site. my measurement ID is G-XXXXXXXXXX</div>
+      </div>
+    </div>
+    <p>Sign up at <a href="https://analytics.google.com" target="_blank">analytics.google.com</a>, create a property for your site, grab the measurement ID, and let Claude Code add the tracking code to every page.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-number">3</div>
+    <h3>Make It Look Better with Google Fonts</h3>
+    <p>Swap the default system font for something with more personality:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">use the Inter font from Google Fonts for headings and body text</div>
+      </div>
+    </div>
+    <p>Browse fonts at <a href="https://fonts.google.com" target="_blank">fonts.google.com</a>. Popular choices: <strong>Inter</strong> (clean), <strong>Space Grotesk</strong> (modern), <strong>DM Sans</strong> (friendly), <strong>Playfair Display</strong> (elegant).</p>
+  </div>
+
+  <!-- Level 2: New Skills -->
+  <h2 style="font-size: 1.3rem; margin: 3rem 0 1rem;"><span>Level 2</span> &mdash; New Skills (This Week)</h2>
+
+  <div class="step">
+    <div class="step-number">4</div>
+    <h3>Learn Basic Prompt Engineering</h3>
+    <p>The better your prompts, the better your results. Here are patterns that work well with Claude Code:</p>
+    <ul>
+      <li><strong>Role + Context + Task:</strong> "I'm building a portfolio site for a photographer. Add a gallery page with a grid layout that opens images in a lightbox."</li>
+      <li><strong>Reference existing sites:</strong> "Make the navigation bar similar to Apple's website &mdash; minimal, sticky, with a blur background."</li>
+      <li><strong>Describe interactions:</strong> "When I hover over a team card, it should lift up slightly with a shadow."</li>
+      <li><strong>Give constraints:</strong> "Keep it under 3 colors. No animations. Mobile-first."</li>
+    </ul>
+    <div class="callout callout-info">
+      <strong>Key insight:</strong> You don't need to learn a programming language, but learning to communicate clearly with AI is a real skill. The more precise you are, the fewer back-and-forth iterations you'll need.
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-number">5</div>
+    <h3>Understand the Files You're Creating</h3>
+    <p>You don't need to <em>write</em> code, but understanding what each file does will help you give better instructions:</p>
+    <ul>
+      <li><strong>HTML</strong> (<code>.html</code>) &mdash; The content and structure. Headings, paragraphs, images, links. Think of it as the blueprint.</li>
+      <li><strong>CSS</strong> (<code>.css</code>) &mdash; The visual styling. Colors, fonts, spacing, animations. Think of it as the interior design.</li>
+      <li><strong>JavaScript</strong> (<code>.js</code>) &mdash; The interactivity. Click handlers, menus, dynamic content. Think of it as the electrical system.</li>
+    </ul>
+    <div class="callout callout-tip">
+      <strong>Try this:</strong> Open one of the HTML files Claude created and read through it. You'll recognize the text content you described. Try changing a word directly in the file and refreshing your browser &mdash; you'll see the change instantly!
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-number">6</div>
+    <h3>Try a CSS Framework: Tailwind CSS</h3>
+    <p><a href="https://tailwindcss.com" target="_blank">Tailwind CSS</a> is a popular styling toolkit that many vibe coders use. Instead of writing custom CSS, you use pre-built utility classes. Claude Code is excellent at writing Tailwind.</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">rebuild my site using Tailwind CSS via the CDN</div>
+      </div>
+    </div>
+    <p>Why it helps: Tailwind makes it faster for Claude Code to style your site, and the results are typically more consistent and responsive out of the box.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-number">7</div>
+    <h3>Add Interactivity with Simple JavaScript</h3>
+    <p>Go beyond static pages. Ask Claude Code to add interactive elements:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add a dark mode toggle button in the nav that switches between light and dark themes</div>
+      </div>
+    </div>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add a search bar that filters the team cards in real time as I type</div>
+      </div>
+    </div>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add smooth scroll-in animations when sections come into view</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Level 3: Bigger Projects -->
+  <h2 style="font-size: 1.3rem; margin: 3rem 0 1rem;"><span>Level 3</span> &mdash; Bigger Projects (This Month)</h2>
+
+  <div class="step">
+    <div class="step-number">8</div>
+    <h3>Build a Full-Stack App with Next.js</h3>
+    <p><a href="https://nextjs.org" target="_blank">Next.js</a> is a popular framework for building more complex web applications &mdash; think apps with user login, databases, and dynamic content. Vercel (where you just deployed) actually made Next.js, so they work perfectly together.</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">create a new Next.js app for a personal blog where I can write posts in markdown</div>
+      </div>
+    </div>
+    <p>Claude Code will set up the entire project structure, install dependencies, and build the app for you.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-number">9</div>
+    <h3>Connect a Database with Supabase</h3>
+    <p><a href="https://supabase.com" target="_blank">Supabase</a> is a free, beginner-friendly database you can use to store and retrieve data (user accounts, posts, comments, form submissions, etc.).</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add a contact form that saves submissions to a Supabase database</div>
+      </div>
+    </div>
+    <p>This is where vibe coding gets powerful &mdash; you're building real applications with persistent data, all by describing what you want.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-number">10</div>
+    <h3>Use APIs to Pull in Live Data</h3>
+    <p>APIs let your website fetch real-time data from other services. For example:</p>
+    <ul>
+      <li><strong>Weather data</strong> from <a href="https://openweathermap.org/api" target="_blank">OpenWeatherMap</a></li>
+      <li><strong>News headlines</strong> from <a href="https://newsapi.org" target="_blank">NewsAPI</a></li>
+      <li><strong>Movie info</strong> from <a href="https://www.omdbapi.com" target="_blank">OMDb</a></li>
+      <li><strong>Sports scores</strong> from various sports APIs</li>
+    </ul>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add a weather widget to my homepage that shows the current weather for Tokyo using the OpenWeatherMap API. My API key is abc123</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-number">11</div>
+    <h3>Build a Mobile App with React Native</h3>
+    <p>Once you're comfortable building websites, try a mobile app. <a href="https://reactnative.dev" target="_blank">React Native</a> lets you build iOS and Android apps, and Claude Code can write it for you.</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">create a React Native app that's a simple to-do list with local storage</div>
+      </div>
+    </div>
+    <p>Same workflow: describe what you want, let Claude Code build it, deploy it.</p>
+  </div>
+
+  <!-- Tools & Resources -->
+  <h2 style="font-size: 1.3rem; margin: 3rem 0 1rem;"><span>Useful</span> Tools &amp; Resources</h2>
+
+  <div class="step">
+    <div class="step-number">&#9881;</div>
+    <h3>Your Vibe Coding Toolkit</h3>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem;">
+      <div class="what-card">
+        <h3><a href="https://cursor.com" target="_blank">Cursor</a></h3>
+        <p>An AI-powered code editor. Like VS Code but with AI built in. Great for when you want a visual editor alongside Claude Code.</p>
+      </div>
+      <div class="what-card">
+        <h3><a href="https://v0.dev" target="_blank">v0 by Vercel</a></h3>
+        <p>Generate UI components by describing them. Perfect for getting design inspiration or ready-made components.</p>
+      </div>
+      <div class="what-card">
+        <h3><a href="https://bolt.new" target="_blank">Bolt.new</a></h3>
+        <p>Build and deploy full-stack apps right in your browser. No terminal needed. Great for quick prototypes.</p>
+      </div>
+      <div class="what-card">
+        <h3><a href="https://lovable.dev" target="_blank">Lovable</a></h3>
+        <p>AI-powered app builder with a visual interface. Describe your app and it builds a working prototype with a database.</p>
+      </div>
+      <div class="what-card">
+        <h3><a href="https://figma.com" target="_blank">Figma</a></h3>
+        <p>Design your website visually before building it. Free to use. Sketch layouts, pick colors, and then describe the design to Claude Code.</p>
+      </div>
+      <div class="what-card">
+        <h3><a href="https://freecodecamp.org" target="_blank">freeCodeCamp</a></h3>
+        <p>If you ever want to learn actual coding fundamentals, this is the best free resource. Completely self-paced.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mindset -->
+  <div class="step" style="margin-top: 2rem;">
+    <div class="step-number">&#9733;</div>
+    <h3>The Vibe Coder's Mindset</h3>
+    <ul>
+      <li><strong>Start small, ship fast</strong> &mdash; A simple live website beats a perfect idea in your head.</li>
+      <li><strong>Iterate constantly</strong> &mdash; Your first version won't be perfect. That's the point. Keep refining.</li>
+      <li><strong>Break things on purpose</strong> &mdash; Try weird prompts, push boundaries, ask for ambitious features. You'll learn what's possible.</li>
+      <li><strong>Read the code sometimes</strong> &mdash; You don't need to write code, but glancing at what Claude creates builds intuition over time.</li>
+      <li><strong>Build things you actually want</strong> &mdash; The best projects come from solving your own problems or building things you're passionate about.</li>
+      <li><strong>Share your work</strong> &mdash; You have a live URL. Send it to friends, post it online, put it on your resume. You built this.</li>
+    </ul>
+    <div class="callout callout-tip" style="margin-top: 1.5rem;">
+      <strong>Remember:</strong> You went from zero to a deployed website in one session. Most coding bootcamps take weeks to get to this point. Vibe coding isn't cheating &mdash; it's a new way of building. The skill is knowing <em>what</em> to build and <em>how</em> to describe it. That's product thinking, and it's incredibly valuable.
+    </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 2.5rem;">
+    <a href="index.html" class="btn">&larr; Back to Home</a>
+  </div>
+</div>
+
+<footer>
+  <p>Vibe Coding Guide &mdash; Built with vibe coding, obviously.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

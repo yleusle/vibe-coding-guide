@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build Your First Website - Vibe Coding Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">VIBE CODING</a>
+    <button class="hamburger" aria-label="Menu">&#9776;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a href="build.html">Build</a></li>
+      <li><a href="deploy.html">Deploy</a></li>
+      <li><a href="extra-mile.html">Extra Mile</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="content">
+  <h2>Build Your <span>First Website</span></h2>
+  <p class="subtitle">Just describe what you want. Claude Code does the rest.</p>
+
+  <!-- Step 1: Think about what you want -->
+  <div class="step">
+    <div class="step-number">1</div>
+    <h3>Decide What to Build</h3>
+    <p>Before you type anything, take a moment to think about what you want. The more specific you are, the better your result will be.</p>
+    <p>Here are some ideas for your first project:</p>
+    <ul>
+      <li>A personal portfolio website</li>
+      <li>A fan page for something you love (sports, music, games)</li>
+      <li>A guide or tutorial site</li>
+      <li>A landing page for a product idea</li>
+      <li>A recipe collection</li>
+    </ul>
+    <div class="callout callout-tip">
+      <strong>Real example:</strong> In the session that inspired this guide, we built a beginner's guide to Formula 1 &mdash; with team profiles, a race calendar, championship standings, and a page explaining the new 2026 rules. All from a single prompt.
+    </div>
+  </div>
+
+  <!-- Step 2: Write your prompt -->
+  <div class="step">
+    <div class="step-number">2</div>
+    <h3>Describe It to Claude Code</h3>
+    <p>In your Claude Code terminal, type a description of what you want. Be specific about the content and structure. Here's the actual prompt that built the F1 website:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">make me a website about f1. it should be a website for someone who just started watching. for example, it should contain information of each team participating: each team member, info of the cars, win history etc. i also want a page that explains the newest rules of the season.</div>
+      </div>
+    </div>
+    <p>Notice how the prompt includes:</p>
+    <ul>
+      <li><strong>What</strong> &mdash; "a website about F1"</li>
+      <li><strong>Who it's for</strong> &mdash; "someone who just started watching"</li>
+      <li><strong>Specific content</strong> &mdash; team info, members, cars, history</li>
+      <li><strong>Structure</strong> &mdash; "a page that explains the rules"</li>
+    </ul>
+  </div>
+
+  <!-- Step 3: Watch it build -->
+  <div class="step">
+    <div class="step-number">3</div>
+    <h3>Watch Claude Code Work</h3>
+    <p>After you hit Enter, Claude Code will:</p>
+    <ul>
+      <li><strong>Research</strong> &mdash; It may search the web for up-to-date information (like current team lineups and race results)</li>
+      <li><strong>Plan</strong> &mdash; It decides the file structure (e.g., <code>index.html</code>, <code>teams.html</code>, <code>rules.html</code>)</li>
+      <li><strong>Write code</strong> &mdash; It creates HTML, CSS, and JavaScript files</li>
+      <li><strong>Style everything</strong> &mdash; Colors, fonts, layout, responsive design</li>
+    </ul>
+    <p>You'll see it creating files in real time. It might ask for permission to create or edit files &mdash; just approve them.</p>
+    <div class="callout callout-info">
+      <strong>What's happening behind the scenes?</strong> Claude is writing actual code files on your computer &mdash; the same HTML, CSS, and JS that professional developers write. The difference is that you described what you wanted in English, and the AI translated that into code.
+    </div>
+  </div>
+
+  <!-- Step 4: Preview -->
+  <div class="step">
+    <div class="step-number">4</div>
+    <h3>Preview Your Website</h3>
+    <p>Once Claude Code finishes, ask it to open the site in your browser:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">open pls</div>
+      </div>
+    </div>
+    <p>Claude Code will run the <code>open</code> command and your website will appear in your default browser. That's it &mdash; your website is built!</p>
+    <div class="callout callout-tip">
+      <strong>Hot tip:</strong> You can keep the conversation going. Don't like the colors? Want to add a section? Just tell Claude Code what to change. Some examples:
+    </div>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">change the background to dark mode</div>
+      </div>
+    </div>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">add a contact form at the bottom</div>
+      </div>
+    </div>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">make it look more modern and minimal</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 5: Understand the files -->
+  <div class="step">
+    <div class="step-number">5</div>
+    <h3>What Got Created?</h3>
+    <p>Claude Code created real files in your project folder. Here's what each type does:</p>
+    <ul>
+      <li><strong>.html files</strong> &mdash; The structure and content of each page (like the skeleton of a building)</li>
+      <li><strong>.css files</strong> &mdash; The visual styling: colors, fonts, spacing, layout (like the paint and decor)</li>
+      <li><strong>.js files</strong> &mdash; Interactive behavior: menus that open, buttons that respond (like the electrical wiring)</li>
+    </ul>
+    <p>You don't need to understand these files to use them. But if you're curious, try opening them in a text editor &mdash; you might recognize some of the content you described!</p>
+  </div>
+
+  <!-- Tips -->
+  <div class="step">
+    <div class="step-number">&#9733;</div>
+    <h3>Tips for Better Results</h3>
+    <ul>
+      <li><strong>Be specific</strong> &mdash; "a portfolio with 3 sections: about, projects, contact" beats "make me a website"</li>
+      <li><strong>Mention the audience</strong> &mdash; "for beginners" or "for professionals" changes the tone and complexity</li>
+      <li><strong>Describe the vibe</strong> &mdash; "dark theme, modern, minimal" or "colorful, playful, fun"</li>
+      <li><strong>Iterate freely</strong> &mdash; You can always say "change this" or "I don't like that, try something else"</li>
+      <li><strong>Ask for features</strong> &mdash; "make it responsive" (works on phones), "add animations", "add a navigation bar"</li>
+    </ul>
+    <div class="callout callout-warn">
+      <strong>Don't worry about mistakes.</strong> You can always tell Claude Code to undo changes, try a different approach, or start over. There's no wrong prompt. Experiment freely!
+    </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 2rem;">
+    <a href="deploy.html" class="btn">Next: Deploy It Live &rarr;</a>
+  </div>
+</div>
+
+<footer>
+  <p>Vibe Coding Guide &mdash; Built with vibe coding, obviously.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

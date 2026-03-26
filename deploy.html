@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deploy Your Website - Vibe Coding Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">VIBE CODING</a>
+    <button class="hamburger" aria-label="Menu">&#9776;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a href="build.html">Build</a></li>
+      <li><a href="deploy.html">Deploy</a></li>
+      <li><a href="extra-mile.html">Extra Mile</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="content">
+  <h2>Deploy <span>Your Website</span></h2>
+  <p class="subtitle">Put it on the internet so anyone can see it. Two steps: GitHub, then Vercel.</p>
+
+  <div class="callout callout-info" style="margin-bottom: 2.5rem;">
+    <strong>Why two services?</strong> <strong>GitHub</strong> stores your code (like a cloud backup for your project). <strong>Vercel</strong> takes that code and turns it into a live website with a real URL. They work together &mdash; when you update your code on GitHub, Vercel automatically updates your site.
+  </div>
+
+  <!-- PART 1: GitHub -->
+  <h2 style="font-size: 1.4rem; margin-bottom: 1.5rem;">Part 1: <span>Push to GitHub</span></h2>
+
+  <!-- Step 1: Install GitHub CLI -->
+  <div class="step">
+    <div class="step-number">1</div>
+    <h3>Install the GitHub CLI</h3>
+    <p>The GitHub CLI (<code>gh</code>) lets you interact with GitHub from your terminal. You can ask Claude Code to install it for you, or do it manually:</p>
+    <div class="code-block">
+      <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body">brew install gh</div>
+    </div>
+    <div class="callout callout-tip">
+      <strong>Vibe coding way:</strong> You can literally just tell Claude Code "push this to GitHub" and it will figure out what needs to be installed and walk you through it. That's what we did!
+    </div>
+  </div>
+
+  <!-- Step 2: Login to GitHub -->
+  <div class="step">
+    <div class="step-number">2</div>
+    <h3>Log In to GitHub</h3>
+    <p>You need to authenticate with your GitHub account. Since this requires interactive input, you run it with the <code>!</code> prefix in Claude Code:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You (in Claude Code)</div>
+        <div class="chat-bubble chat-user">login to github</div>
+      </div>
+      <div>
+        <div class="chat-label">Claude</div>
+        <div class="chat-bubble chat-ai">You'll need to run this interactively. Type:<br><code>! gh auth login</code></div>
+      </div>
+    </div>
+    <p>The <code>!</code> prefix tells Claude Code to run the command in a way that lets you interact with it. Follow the prompts:</p>
+    <ul>
+      <li>Choose <strong>GitHub.com</strong></li>
+      <li>Choose <strong>HTTPS</strong> for the protocol</li>
+      <li>Choose <strong>Login with a web browser</strong></li>
+      <li>Copy the one-time code, press Enter, and paste it in the browser</li>
+    </ul>
+    <div class="callout callout-warn">
+      <strong>No GitHub account?</strong> Create one for free at <a href="https://github.com" target="_blank">github.com</a>. You'll need an account to store your code online.
+    </div>
+  </div>
+
+  <!-- Step 3: Create repo and push -->
+  <div class="step">
+    <div class="step-number">3</div>
+    <h3>Create a Repository &amp; Push</h3>
+    <p>Now just ask Claude Code to handle the rest:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">push this to github</div>
+      </div>
+    </div>
+    <p>Claude Code will automatically:</p>
+    <ul>
+      <li><strong>Initialize git</strong> &mdash; Set up version tracking for your project</li>
+      <li><strong>Commit your files</strong> &mdash; Package all your code with a descriptive message</li>
+      <li><strong>Create a GitHub repository</strong> &mdash; A home for your code on the web</li>
+      <li><strong>Push your code</strong> &mdash; Upload everything to GitHub</li>
+    </ul>
+    <p>You'll get back a URL like <code>https://github.com/yourusername/my-website</code> &mdash; that's your code living on the internet!</p>
+    <div class="callout callout-info">
+      <strong>What is git?</strong> Git is a version control system &mdash; it tracks every change you make to your code, like an undo history on steroids. GitHub is a website that hosts git repositories (projects) online. You don't need to learn git commands &mdash; Claude Code handles them for you.
+    </div>
+  </div>
+
+  <!-- PART 2: Vercel -->
+  <h2 style="font-size: 1.4rem; margin: 3rem 0 1.5rem;">Part 2: <span>Deploy on Vercel</span></h2>
+
+  <!-- Step 4: Create Vercel account -->
+  <div class="step">
+    <div class="step-number">4</div>
+    <h3>Create a Vercel Account</h3>
+    <p>Go to <a href="https://vercel.com" target="_blank">vercel.com</a> and sign up. The easiest way is to <strong>sign up with your GitHub account</strong> &mdash; this automatically connects the two services.</p>
+  </div>
+
+  <!-- Step 5: Login to Vercel -->
+  <div class="step">
+    <div class="step-number">5</div>
+    <h3>Log In to Vercel CLI</h3>
+    <p>Just like GitHub, you need to authenticate. Run this in Claude Code:</p>
+    <div class="code-block">
+      <div class="code-header"><span>Claude Code</span><button class="copy-btn">Copy</button></div>
+      <div class="code-body">! npx vercel login</div>
+    </div>
+    <p>It will open a browser window for you to confirm the login.</p>
+    <div class="callout callout-info">
+      <strong>What is npx?</strong> It's a tool that comes with Node.js. It lets you run packages without permanently installing them. <code>npx vercel</code> means "download and run the Vercel tool."
+    </div>
+  </div>
+
+  <!-- Step 6: Deploy -->
+  <div class="step">
+    <div class="step-number">6</div>
+    <h3>Deploy!</h3>
+    <p>Tell Claude Code to deploy to Vercel:</p>
+    <div class="chat-example">
+      <div>
+        <div class="chat-label chat-label-right">You</div>
+        <div class="chat-bubble chat-user">deploy on vercel</div>
+      </div>
+    </div>
+    <p>Claude Code will run the deployment command. You'll see a progress bar as your files upload, and then you'll get a URL like:</p>
+    <div class="code-block">
+      <div class="code-header"><span>Output</span></div>
+      <div class="code-body"><span class="string">https://my-website-pearl.vercel.app</span></div>
+    </div>
+    <p><strong>That's your live website!</strong> Share that URL with anyone and they can see what you built.</p>
+  </div>
+
+  <!-- What's next -->
+  <div class="step">
+    <div class="step-number">&#127881;</div>
+    <h3>You Did It!</h3>
+    <p>You just went from zero to a deployed website without writing a single line of code. Here's what you accomplished:</p>
+    <ul class="checklist">
+      <li class="done">Installed developer tools (Homebrew, Node.js, Claude Code)</li>
+      <li class="done">Built a multi-page website using natural language</li>
+      <li class="done">Pushed your code to GitHub</li>
+      <li class="done">Deployed a live website on Vercel</li>
+    </ul>
+
+    <div class="callout callout-tip" style="margin-top: 1.5rem;">
+      <strong>What next?</strong>
+      <ul style="margin-top: .5rem; padding-left: 1.2rem;">
+        <li><strong>Make changes</strong> &mdash; Open Claude Code, describe changes, and redeploy with <code>! npx vercel --prod</code></li>
+        <li><strong>Custom domain</strong> &mdash; In your Vercel dashboard, you can connect a custom domain (like <code>mysite.com</code>)</li>
+        <li><strong>Build something new</strong> &mdash; Create a new folder, run <code>claude</code>, and start describing your next project</li>
+        <li><strong>Get ambitious</strong> &mdash; Try building an app with a database, user accounts, or an API. Claude Code can handle it.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="step" style="text-align: center;">
+    <h3>The Complete Flow</h3>
+    <p style="font-size: 1.1rem; line-height: 2;">
+      <strong>Install tools</strong> &rarr; <strong>Run <code>claude</code></strong> &rarr; <strong>Describe your idea</strong> &rarr; <strong>Preview locally</strong> &rarr; <strong>Push to GitHub</strong> &rarr; <strong>Deploy on Vercel</strong> &rarr; <strong>Share your URL</strong>
+    </p>
+    <p style="margin-top: 1rem; color: var(--muted);">That's the whole vibe coding workflow. Rinse and repeat for any project.</p>
+  </div>
+
+  <div style="text-align: center; margin-top: 2rem;">
+    <a href="index.html" class="btn">&larr; Back to Home</a>
+  </div>
+</div>
+
+<footer>
+  <p>Vibe Coding Guide &mdash; Built with vibe coding, obviously.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
